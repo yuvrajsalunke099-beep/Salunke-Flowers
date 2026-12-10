@@ -14,3 +14,4 @@ SALUNKE FLOWERS & DECORATORS WEBSITE
    - GitHub will provide a public website address after deployment.
 
 Note: The photos currently shown are illustrative sample photos, not confirmed photos of your actual products or work. Replace them with your own business photos when available.
+gallery
