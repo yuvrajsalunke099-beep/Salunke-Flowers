@@ -16,19 +16,39 @@ SALUNKE FLOWERS & DECORATORS WEBSITE
 Note: The photos currently shown are illustrative sample photos, not confirmed photos of your actual products or work. Replace them with your own business photos when available.
 gallery
 
+
 <section id="gallery">
   <h2>Our Decoration Gallery 🌸</h2>
+
   <div class="gallery-container">
-    <img src="WhatsApp%20Image%202026-12-10%20at%206.21.12%20PM.jpeg"
-         alt="Flower Decoration">
+
+    <img src="images/decoration1.jpeg" alt="Flower Decoration">
+    <img src="images/decoration2.jpeg" alt="Wedding Decoration">
+    <img src="images/decoration3.jpeg" alt="Event Decoration">
+    <img src="images/decoration4.jpeg" alt="Stage Decoration">
+    <img src="images/decoration5.jpeg" alt="Floral Decoration">
+
   </div>
 </section>
 
 <style>
+.gallery-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
 .gallery-container img {
-  width: 300px;
+  width: 100%;
   height: 250px;
   object-fit: cover;
   border-radius: 15px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.gallery-container img:hover {
+  transform: scale(1.04);
 }
 </style>
